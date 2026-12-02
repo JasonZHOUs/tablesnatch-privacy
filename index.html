@@ -1,65 +1,269 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TableSnatch Privacy Policy</title>
-<meta name="description" content="Privacy Policy for the TableSnatch Chrome extension.">
+<meta name="description" content="Privacy Policy explaining how TableSnatch accesses and processes webpage table content.">
 <style>
-  :root { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --rule:#d1d9e0; --accent:#0969da; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --rule:#30363d; --accent:#4493f8; }
+:root {
+  --bg:#ffffff;
+  --fg:#1f2328;
+  --muted:#59636e;
+  --rule:#d1d9e0;
+  --accent:#0969da;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#0d1117;
+    --fg:#e6edf3;
+    --muted:#9198a1;
+    --rule:#30363d;
+    --accent:#4493f8;
   }
-  body { margin:0; background:var(--bg); color:var(--fg);
-         font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:48px 16px 64px; }
-  h1 { font-size:2rem; margin:0 0 4px; }
-  .updated { color:var(--muted); margin:0 0 32px; }
-  h2 { font-size:1.2rem; margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--rule); }
-  ul { padding-left:1.4em; }
-  code { font-size:.92em; background:var(--rule); padding:1px 5px; border-radius:4px; }
-  a { color:var(--accent); }
+}
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font:16px/1.7 -apple-system,BlinkMacSystemFont,
+  "Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+main {
+  max-width:780px;
+  margin:0 auto;
+  padding:48px 20px 64px;
+}
+h1 { font-size:2rem; margin:0 0 6px; }
+h2 {
+  font-size:1.2rem;
+  margin:32px 0 8px;
+  padding-top:16px;
+  border-top:1px solid var(--rule);
+}
+.updated { color:var(--muted); margin-bottom:30px; }
+ul { padding-left:1.5em; }
+a { color:var(--accent); }
 </style>
 </head>
 <body>
 <main>
-  <h1>TableSnatch Privacy Policy</h1>
-  <p class="updated">Last updated: December 1, 2026</p>
 
-  <p>TableSnatch is a browser extension that helps users extract tables from webpages, select columns, copy table data, and export data to CSV or Excel (.xlsx) files.</p>
+<h1>TableSnatch Privacy Policy</h1>
+<p class="updated">Last updated: December 2, 2026</p>
 
-  <h2>1. Information We Process</h2>
-  <p>When a user activates TableSnatch, the extension accesses HTML tables on the currently active webpage to provide its table extraction and export functionality.</p>
-  <p>Table content is processed locally within the user's browser. This content may include information present in the webpage's tables.</p>
+<p>
+TableSnatch is a Chrome extension that allows users to detect HTML
+tables on the currently active webpage, select tables and columns,
+copy table data, and export it as CSV or Excel (.xlsx) files.
+This policy explains what information the extension accesses,
+how it is processed, stored, and shared.
+</p>
 
-  <h2>2. Data Collection and Transmission</h2>
-  <p>TableSnatch does not collect or transmit webpage table data to the developer or third-party servers.</p>
-  <p>TableSnatch does not require user registration and does not use analytics, advertising trackers, or tracking services.</p>
+<h2>1. Information Accessed and Processed</h2>
 
-  <h2>3. Browser Permissions</h2>
-  <p>TableSnatch requests the following permissions:</p>
-  <ul>
-    <li><code>activeTab</code>: Allows temporary access to the active webpage when the user activates the extension.</li>
-    <li><code>scripting</code>: Allows the extension to execute table detection and extraction functionality on the active webpage.</li>
-  </ul>
-  <p>These permissions are used solely to provide TableSnatch's core functionality.</p>
+<p>
+When a user activates TableSnatch, the extension accesses HTML table
+content on the currently active webpage.
+</p>
 
-  <h2>4. Data Storage and Export</h2>
-  <p>Table data is processed locally in the browser. Users can copy selected data to their clipboard or download it as CSV or XLSX files.</p>
-  <p>Exported files and copied data remain under the user's control. TableSnatch does not upload these files or their contents.</p>
+<p>The information processed may include:</p>
+<ul>
+<li>Table headers and column names.</li>
+<li>Text and numerical values contained in table cells.</li>
+<li>Table structure, including rows, columns, and cell positions.</li>
+<li>Text displayed within table cells, including visible link text.</li>
+</ul>
 
-  <h2>5. Data Sharing and Selling</h2>
-  <p>TableSnatch does not sell, share, or transfer user data to third parties.</p>
-  <p>User data is not used for advertising, creditworthiness assessment, or purposes unrelated to the extension's functionality.</p>
+<p>
+Webpage tables may contain personal, financial, or other sensitive
+information depending on the content of the website. TableSnatch
+does not independently determine the sensitivity of individual
+table values.
+</p>
 
-  <h2>6. Children's Privacy</h2>
-  <p>TableSnatch does not knowingly collect personal information from children.</p>
+<h2>2. Purpose of Access and Processing</h2>
 
-  <h2>7. Changes to This Policy</h2>
-  <p>This Privacy Policy may be updated if TableSnatch's functionality or data practices change. Any updates will be published on this page with a revised effective date.</p>
+<p>
+TableSnatch accesses webpage content solely to provide its
+table extraction and export functionality.
+</p>
 
-  <h2>8. Contact</h2>
-  <p>For privacy-related questions, users may contact the developer through the support information provided on the TableSnatch Chrome Web Store listing.</p>
+<ul>
+<li>Detect HTML tables on the active webpage.</li>
+<li>Display detected tables and their dimensions.</li>
+<li>Allow users to select a table and specific columns.</li>
+<li>Copy selected table data to the clipboard when requested.</li>
+<li>Generate CSV or XLSX files when requested.</li>
+</ul>
+
+<p>
+The extension does not use webpage content for advertising,
+user profiling, browsing-history tracking, or unrelated purposes.
+</p>
+
+<h2>3. Local Data Processing</h2>
+
+<p>
+Table extraction, column selection, data formatting, and file
+generation are performed locally within the user's browser.
+</p>
+
+<p>
+TableSnatch does not transmit extracted webpage table content
+to the developer's servers or third-party data-processing servers.
+It does not use remote AI services, cloud databases, or external
+analytics services to process table content.
+</p>
+
+<p>
+The extension does not continuously monitor webpages or
+automatically collect tables in the background. Access occurs
+when the user activates the extension.
+</p>
+
+<h2>4. Data Storage and Retention</h2>
+
+<p>
+Extracted table data is handled temporarily in browser memory
+while the user interacts with the extension. TableSnatch does
+not maintain a remote database or a developer-controlled
+repository of extracted table content.
+</p>
+
+<p>
+The extension does not intentionally retain extracted table
+content after the relevant interaction has ended.
+</p>
+
+<p>
+When the user selects Copy, the selected table data is written
+to the system clipboard through browser clipboard functionality.
+Clipboard retention and management are controlled by the
+user's browser and operating system.
+</p>
+
+<p>
+When the user selects an export option, TableSnatch generates
+a file locally and initiates a browser download. The resulting
+CSV or XLSX file is controlled by the user and stored according
+to the browser's download settings.
+</p>
+
+<p>
+TableSnatch does not independently upload, synchronize, or
+remotely store copied or exported content.
+</p>
+
+<h2>5. Data Sharing and Disclosure</h2>
+
+<p>
+TableSnatch does not sell, rent, or share extracted webpage
+table content with the developer or third parties.
+</p>
+
+<p>
+No webpage table content is transmitted to advertising networks,
+analytics providers, data brokers, or external processing services.
+</p>
+
+<p>
+The extension's intended output destinations are the system
+clipboard and locally downloaded files, initiated by the user.
+</p>
+
+<h2>6. Browser Permissions</h2>
+
+<p>TableSnatch uses the following Chrome permissions:</p>
+
+<ul>
+<li>
+<strong>activeTab:</strong>
+Provides temporary access to the currently active webpage
+after the user activates the extension. This is necessary
+to identify and extract HTML tables.
+</li>
+<li>
+<strong>scripting:</strong>
+Allows TableSnatch to execute its table detection and
+extraction logic on the active webpage following
+user interaction.
+</li>
+</ul>
+
+<p>
+These permissions are limited to the extension's disclosed
+single purpose. TableSnatch does not require persistent
+access to all websites or unrelated browser tabs.
+</p>
+
+<h2>7. Third-Party Services</h2>
+
+<p>
+TableSnatch does not integrate third-party analytics,
+advertising, tracking, or cloud data-processing services.
+Extracted webpage content is not shared with external
+service providers.
+</p>
+
+<h2>8. User Control</h2>
+
+<p>
+Users decide when to activate TableSnatch, which table to
+process, which columns to select, and whether to copy or
+export the resulting data.
+</p>
+
+<p>
+Users can close the extension popup at any time.
+Users can delete downloaded files and manage clipboard
+contents through their operating system.
+The extension can be uninstalled through Chrome's
+extension management page.
+</p>
+
+<h2>9. Security and Limited Use</h2>
+
+<p>
+TableSnatch limits access to webpage content to the
+functionality described in this policy. Since extracted
+table data is processed locally and is not transmitted
+to external servers, the extension minimizes risks
+associated with remote data transmission and centralized
+data storage.
+</p>
+
+<p>
+The use of information received from Chrome extension
+APIs adheres to the Chrome Web Store User Data Policy,
+including the Limited Use requirements.
+</p>
+
+<h2>10. Children's Privacy</h2>
+
+<p>
+TableSnatch does not knowingly collect personal information
+from children.
+</p>
+
+<h2>11. Changes to This Policy</h2>
+
+<p>
+This Privacy Policy may be updated if the extension's
+functionality or data practices change. Material changes
+will be reflected in the updated policy published on
+this page.
+</p>
+
+<h2>12. Contact</h2>
+
+<p>
+For privacy-related questions or concerns, users may
+contact the developer through the support information
+provided on the TableSnatch Chrome Web Store listing.
+</p>
+
 </main>
 </body>
 </html>
